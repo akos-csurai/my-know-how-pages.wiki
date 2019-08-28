@@ -15,15 +15,20 @@ Not yet a complete collection but it is growing ...
 * https://en.wikipedia.org/wiki/State_pattern
 * https://refactoring.guru/design-patterns/state
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/state
+
 ### 1.8 Strategy
+* [Strategy-Pattern description](https://github.com/akos-csurai/my-know-how-pages/wiki/Strategy-Pattern)
 * https://en.wikipedia.org/wiki/Strategy_pattern
 * https://refactoring.guru/design-patterns/strategy
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/strategy
+
 ### 1.9 Template Method
 * https://en.wikipedia.org/wiki/Template_method_pattern
 * https://refactoring.guru/design-patterns/template-method
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/templatemethod
+
 ### 1.10 Visitor
+[Visitor-Pattern description](https://github.com/akos-csurai/my-know-how-pages/wiki/Visitor-Pattern)
 * https://en.wikipedia.org/wiki/Visitor_pattern
 * https://refactoring.guru/design-patterns/visitor
 
@@ -46,11 +51,13 @@ Not yet a complete collection but it is growing ...
 * https://en.wikipedia.org/wiki/Composite_pattern
 * https://refactoring.guru/design-patterns/comp
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/composite
+
 ### 3.4 Decorator
 * https://en.wikipedia.org/wiki/Decorator_pattern
 * https://refactoring.guru/design-patterns/decorator
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/decorator1
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/decorator2
+
 ### 3.5 Facade
 ### 3.6 FlyWeight
 ### 3.7 Proxy
