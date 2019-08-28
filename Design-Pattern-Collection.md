@@ -17,7 +17,8 @@ Not yet a complete collection but it is growing ...
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/state
 
 ### 1.8 Strategy
-[****Strategy-Pattern description](https://github.com/akos-csurai/my-know-how-pages/wiki/Strategy-Pattern)
+**Strategy-Pattern description**: 
+[local page](https://github.com/akos-csurai/my-know-how-pages/wiki/Strategy-Pattern)
 * https://en.wikipedia.org/wiki/Strategy_pattern
 * https://refactoring.guru/design-patterns/strategy
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/strategy
@@ -28,7 +29,8 @@ Not yet a complete collection but it is growing ...
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/templatemethod
 
 ### 1.10 Visitor
-[Visitor-Pattern description](https://github.com/akos-csurai/my-know-how-pages/wiki/Visitor-Pattern)
+**Visitor-Pattern description** : 
+[local page](https://github.com/akos-csurai/my-know-how-pages/wiki/Visitor-Pattern)
 * https://en.wikipedia.org/wiki/Visitor_pattern
 * https://refactoring.guru/design-patterns/visitor
 
