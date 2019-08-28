@@ -1,42 +1,58 @@
 # Design Pattern
 Not yet a complete collection but it is growing ...
 
-## Behavioral Design Patterns
-### Chain of Responsibility
+## 1 Behavioral Design Patterns
+### 1.1 Chain of Responsibility
 * https://en.wikipedia.org/wiki/Chain-of-responsibility_pattern
 * https://refactoring.guru/design-patterns/chain-of-responsibility
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/chainoresponsibility
-### State
+### 1.2 Command 
+### 1.3 Iterator 
+### 1.4 Mediator 
+### 1.5 Memento
+### 1.6 Observer
+### 1.7 State
 * https://en.wikipedia.org/wiki/State_pattern
 * https://refactoring.guru/design-patterns/state
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/state
-### Template Method
-* https://en.wikipedia.org/wiki/Template_method_pattern
-* https://refactoring.guru/design-patterns/template-method
-* https://gitlab.com/avincze73/iqjb-20190715/tree/master/templatemethod
-### Strategy
+### 1.8 Strategy
 * https://en.wikipedia.org/wiki/Strategy_pattern
 * https://refactoring.guru/design-patterns/strategy
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/strategy
-### Visitor
+### 1.9 Template Method
+* https://en.wikipedia.org/wiki/Template_method_pattern
+* https://refactoring.guru/design-patterns/template-method
+* https://gitlab.com/avincze73/iqjb-20190715/tree/master/templatemethod
+### 1.10 Visitor
 * https://en.wikipedia.org/wiki/Visitor_pattern
 * https://refactoring.guru/design-patterns/visitor
 
 
-## Creational Design Patterns
-## Structural Design Patterns
-### Adapter
+## 2 Creational Design Patterns
+### 2.1 Factory Method
+### 2.2 Abstract Factory
+### 2.3 Builder
+### 2.4 Prototype
+### 2.5 Singleton
+
+## 3 Structural Design Patterns
+### 3.1 Adapter
 * https://en.wikipedia.org/wiki/Adapter_pattern
 * https://refactoring.guru/design-patterns/adapter
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/adapter
-### Composite
+### 3.2 Bridge
+
+### 3.3 Composite
 * https://en.wikipedia.org/wiki/Composite_pattern
 * https://refactoring.guru/design-patterns/comp
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/composite
-### Decorator
+### 3.4 Decorator
 * https://en.wikipedia.org/wiki/Decorator_pattern
 * https://refactoring.guru/design-patterns/decorator
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/decorator1
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/decorator2
+### 3.5 Facade
+### 3.6 FlyWeight
+### 3.7 Proxy
 
 
