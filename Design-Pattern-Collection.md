@@ -17,7 +17,7 @@ Not yet a complete collection but it is growing ...
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/state
 
 ### 1.8 Strategy
-* [Strategy-Pattern description](https://github.com/akos-csurai/my-know-how-pages/wiki/Strategy-Pattern)
+[****Strategy-Pattern description](https://github.com/akos-csurai/my-know-how-pages/wiki/Strategy-Pattern)
 * https://en.wikipedia.org/wiki/Strategy_pattern
 * https://refactoring.guru/design-patterns/strategy
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/strategy
