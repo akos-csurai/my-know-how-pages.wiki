@@ -1,6 +1,6 @@
- The must to have book link: [Design Patterns, Elements of Reusable Object-Oriented Software](https://github.com/dieforfree/edsebooks/blob/master/ebooks/Design%20Patterns%2C%20Elements%20of%20Reusable%20Object-Oriented%20Software.pdf)
+ The must have book: [Design Patterns, Elements of Reusable Object-Oriented Software](https://github.com/dieforfree/edsebooks/blob/master/ebooks/Design%20Patterns%2C%20Elements%20of%20Reusable%20Object-Oriented%20Software.pdf)
 
-I have the Hungarian version of that book: [but do not ever think to buy it!](https://rukkola.hu/konyvek/10176-programtervezesi_mintak) I would say : It's like an Italian salad recipe which is translated from Hindi by a corporate lawyer, only using a Chinese speaking smartphone to cross-translate it.
+I have to admit I got the Hungarian version of that book: [but do not ever think to buy it!](https://rukkola.hu/konyvek/10176-programtervezesi_mintak) I would say : It's like an Italian salad recipe which is translated from Hindi by a corporate lawyer, only using a Chinese speaking smartphone to cross-translate it.
 
 # Design Pattern
 A static link collection. Not yet complete, but it is growing ...
