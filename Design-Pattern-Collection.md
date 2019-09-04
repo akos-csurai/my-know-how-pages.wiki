@@ -53,7 +53,7 @@ A static link collection. Not yet complete, but it is growing ...
 
 ### 3.3 Composite
 * https://en.wikipedia.org/wiki/Composite_pattern
-* https://refactoring.guru/design-patterns/comp
+* https://refactoring.guru/design-patterns/composite
 * https://gitlab.com/avincze73/iqjb-20190715/tree/master/composite
 
 ### 3.4 Decorator
