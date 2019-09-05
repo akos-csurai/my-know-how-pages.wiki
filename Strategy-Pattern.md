@@ -27,7 +27,7 @@ or you can implement a **setContext** function.
 
 # Structure
 
-[UML Structure (in wikipedia)](https://en.wikipedia.org/wiki/Strategy_pattern#Structure)
+[Strategy Pattern UML Structure (in wikipedia)](https://en.wikipedia.org/wiki/Strategy_pattern#Structure)
 
 # todo
 
