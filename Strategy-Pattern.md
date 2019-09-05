@@ -29,6 +29,7 @@ or you can implement a **setContext** function.
 
 [Strategy Pattern UML Structure (in wikipedia)](https://en.wikipedia.org/wiki/Strategy_pattern#Structure)
 
+Patten structure does not include the function that can change policy or strategy of the object.
 
 ***
 
