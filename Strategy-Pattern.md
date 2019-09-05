@@ -25,4 +25,6 @@ or you can implement a **setContext** function.
 * compress, encode, check input files with different algorithm ... 
 * plot or display a graph with different format (piechart, barchart, ...)
 
+# Structure
 
+[UML Structure (in wikipedia)](https://en.wikipedia.org/wiki/Strategy_pattern#Structure)
