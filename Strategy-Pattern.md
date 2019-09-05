@@ -29,6 +29,9 @@ or you can implement a **setContext** function.
 
 [Strategy Pattern UML Structure (in wikipedia)](https://en.wikipedia.org/wiki/Strategy_pattern#Structure)
 
+
+***
+
 ### todo
 
 I still want to collect real world example how to customize stream methods 
