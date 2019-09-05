@@ -35,5 +35,5 @@ or you can implement a **setContext** function.
 ### todo
 
 I still want to collect real world example how to customize stream methods 
-(Ex: filter, map, flatMap, distinct, sorted peek, limit, skip)
+(Example: filter, map, flatMap, distinct, sorted, peek, limit, skip)
 in java 8.
