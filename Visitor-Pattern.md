@@ -23,3 +23,6 @@ Than why the functionality cannot be implemented in the visited classes?
 
 So you need to carefully consider how to implement the functionality. 
 Is there any alternative? Check this conversation: [in stackoverflow](https://stackoverflow.com/questions/985960/alternative-to-the-visitor-pattern)
+
+# Structure
+[Visitor Pattern UML Structure in wikipedia](https://en.wikipedia.org/wiki/Visitor_pattern#Structure)
