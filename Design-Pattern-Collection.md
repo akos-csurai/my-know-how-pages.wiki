@@ -66,4 +66,11 @@ A static link collection. Not yet complete, but it is growing ...
 ### 3.6 FlyWeight
 ### 3.7 Proxy
 
-
+## 4. Functional
+## 5. Concurency
+* https://en.wikipedia.org/wiki/Concurrency_pattern
+## 6. Architectural
+* https://en.wikipedia.org/wiki/Architectural_pattern
+### 6.1 MVC
+* https://en.wikipedia.org/wiki/Model–view–controller
+* https://www.javatpoint.com/spring-mvc-tutorial
