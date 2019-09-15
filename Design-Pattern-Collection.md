@@ -74,3 +74,6 @@ A static link collection. Not yet complete, but it is growing ...
 ### 6.1 MVC
 * https://en.wikipedia.org/wiki/Model–view–controller
 * https://www.javatpoint.com/spring-mvc-tutorial
+## 7 Cloud Distributed
+### 7.1 MapReduce
+https://en.wikipedia.org/wiki/MapReduce
